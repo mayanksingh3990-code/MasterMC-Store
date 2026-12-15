@@ -627,15 +627,44 @@ async function copyServerIp() {
 const POLICIES = {
   terms: {
     title: 'Terms and Conditions',
-    html: '<p><strong>Placeholder Notice:</strong> Replace with MasterMC official Terms and Conditions. All purchases are virtual items for the MasterMC Minecraft server and are processed by Razorpay.</p>',
+        html: `
+      <p><strong>Last Updated:</strong> December 2026</p>
+      <p>Welcome to <strong>MasterMC</strong> (<code>store.mastermc.in</code>). By purchasing virtual ranks, crate keys, or points for our Minecraft server (<code>play.mastermc.in</code>), you agree to these Terms and Conditions.</p>
+      <h2>1. Virtual Goods &amp; Delivery</h2>
+      <p>All items sold on MasterMC are digital, non-physical virtual goods usable only on the MasterMC Minecraft network. Items are delivered automatically in-game once payment is confirmed by Razorpay and you join the server.</p>
+      <h2>2. Account Accuracy</h2>
+      <p>You are responsible for entering the correct Minecraft Java or Bedrock (<code>.</code> prefix) username before checkout. Purchases sent to a mistyped username cannot be transferred automatically.</p>
+      <h2>3. Server Rules &amp; Compliance</h2>
+      <p>Purchasing a rank or item does not exempt any player from MasterMC server rules. Accounts banned for rule violations (cheating, exploiting, chargebacks) forfeit access to purchased perks without refund.</p>
+      <h2>4. Contact &amp; Support</h2>
+      <p>For billing or delivery questions, contact us on our official <a href="https://discord.gg/vuUEFKjKG" target="_blank" rel="noopener noreferrer">MasterMC Discord</a>.</p>
+    `,
   },
   privacy: {
     title: 'Privacy Policy',
-    html: '<p><strong>Placeholder Notice:</strong> Replace with MasterMC official Privacy Policy. Checkout data is handled securely by Razorpay under their privacy policy.</p>',
+    html: `
+      <p><strong>Last Updated:</strong> December 2026</p>
+      <p>MasterMC respects your privacy. This policy explains what information is collected when you use <code>store.mastermc.in</code>.</p>
+      <h2>1. Information We Collect</h2>
+      <p>We collect only your Minecraft username (and edition: Java or Bedrock) along with your selected store items to deliver purchases in-game. Your cart and username are saved locally in your browser via <code>localStorage</code>.</p>
+      <h2>2. Payment Processing</h2>
+      <p>All payments are processed securely by <strong>Razorpay</strong>. MasterMC never sees, collects, or stores your card numbers, UPI PIN, or bank credentials. Payment details are governed by Razorpay&apos;s Privacy Policy.</p>
+      <h2>3. Data Usage</h2>
+      <p>Order records (order ID, username, purchased packages, and delivery status) are used solely for automated in-game delivery, fraud prevention, and customer support via <a href="https://discord.gg/vuUEFKjKG" target="_blank" rel="noopener noreferrer">MasterMC Discord</a>.</p>
+    `,
   },
   refund: {
     title: 'Refund Policy',
-    html: '<p><strong>Placeholder Notice:</strong> Replace with MasterMC official Refund Policy. Virtual items and ranks are generally non-refundable once delivered.</p>',
+    html: `
+      <p><strong>Last Updated:</strong> December 2026</p>
+      <p>Because all items on <strong>MasterMC</strong> (<code>store.mastermc.in</code>) are digital virtual goods delivered immediately to your Minecraft account, all sales are generally <strong>final and non-refundable</strong> once delivered.</p>
+      <h2>1. Failed or Duplicate Payments</h2>
+      <p>If your payment was deducted by Razorpay but your items were not delivered in-game, or if you were accidentally charged twice for the same order, contact our staff on <a href="https://discord.gg/vuUEFKjKG" target="_blank" rel="noopener noreferrer">MasterMC Discord</a> with your Razorpay Payment ID and Minecraft username within 7 days.</p>
+      <h2>2. Approved Refunds</h2>
+      <p>Verified duplicate charges or undeliverable technical errors will be resolved either by manual delivery or a refund to your original payment method via Razorpay within 5–7 business days.</p>
+      <h2>3. Chargebacks</h2>
+      <p>Opening an unauthorized dispute or chargeback without contacting support first will result in a permanent ban from the MasterMC network and store.</p>
+    `,
   },
 };
 
