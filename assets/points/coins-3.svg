@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#3d0914"/>
+      <stop offset="100%" stop-color="#0f0f0f"/>
+    </radialGradient>
+    <linearGradient id="goldTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff099"/>
+      <stop offset="50%" stop-color="#f5b700"/>
+      <stop offset="100%" stop-color="#b87700"/>
+    </linearGradient>
+    <linearGradient id="goldSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c4c00"/>
+      <stop offset="45%" stop-color="#f0a800"/>
+      <stop offset="100%" stop-color="#5c3500"/>
+    </linearGradient>
+    <g id="coin">
+      <path d="M-38,0 v13 a38,14 0 0,0 76,0 v-13 z" fill="url(#goldSide)" stroke="#e00024" stroke-width="2"/>
+      <ellipse cx="0" cy="0" rx="38" ry="14" fill="url(#goldTop)" stroke="#e00024" stroke-width="2.2"/>
+      <ellipse cx="0" cy="0" rx="26" ry="9" fill="none" stroke="#8a5600" stroke-width="1.3" opacity="0.75"/>
+    </g>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="320" rx="165" ry="38" fill="#17171e" stroke="#e00024" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Back left & right stacks -->
+  <g transform="translate(105,274)"><use href="#coin"/></g><g transform="translate(105,260)"><use href="#coin"/></g>
+  <g transform="translate(105,246)"><use href="#coin"/></g><g transform="translate(105,232)"><use href="#coin"/></g>
+  <g transform="translate(105,218)"><use href="#coin"/></g><g transform="translate(105,204)"><use href="#coin"/></g>
+  <g transform="translate(105,190)"><use href="#coin"/></g>
+
+  <g transform="translate(295,274)"><use href="#coin"/></g><g transform="translate(295,260)"><use href="#coin"/></g>
+  <g transform="translate(295,246)"><use href="#coin"/></g><g transform="translate(295,232)"><use href="#coin"/></g>
+  <g transform="translate(295,218)"><use href="#coin"/></g><g transform="translate(295,204)"><use href="#coin"/></g>
+  <g transform="translate(295,190)"><use href="#coin"/></g><g transform="translate(295,176)"><use href="#coin"/></g>
+
+  <!-- Mid left & right stacks -->
+  <g transform="translate(152,292)"><use href="#coin"/></g><g transform="translate(152,278)"><use href="#coin"/></g>
+  <g transform="translate(152,264)"><use href="#coin"/></g><g transform="translate(152,250)"><use href="#coin"/></g>
+  <g transform="translate(152,236)"><use href="#coin"/></g><g transform="translate(152,222)"><use href="#coin"/></g>
+  <g transform="translate(152,208)"><use href="#coin"/></g><g transform="translate(152,194)"><use href="#coin"/></g>
+  <g transform="translate(152,180)"><use href="#coin"/></g>
+
+  <g transform="translate(248,292)"><use href="#coin"/></g><g transform="translate(248,278)"><use href="#coin"/></g>
+  <g transform="translate(248,264)"><use href="#coin"/></g><g transform="translate(248,250)"><use href="#coin"/></g>
+  <g transform="translate(248,236)"><use href="#coin"/></g><g transform="translate(248,222)"><use href="#coin"/></g>
+  <g transform="translate(248,208)"><use href="#coin"/></g><g transform="translate(248,194)"><use href="#coin"/></g>
+  <g transform="translate(248,180)"><use href="#coin"/></g><g transform="translate(248,166)"><use href="#coin"/></g>
+
+  <!-- Center towering stack (12 coins) -->
+  <g transform="translate(200,308)"><use href="#coin"/></g><g transform="translate(200,294)"><use href="#coin"/></g>
+  <g transform="translate(200,280)"><use href="#coin"/></g><g transform="translate(200,266)"><use href="#coin"/></g>
+  <g transform="translate(200,252)"><use href="#coin"/></g><g transform="translate(200,238)"><use href="#coin"/></g>
+  <g transform="translate(200,224)"><use href="#coin"/></g><g transform="translate(200,210)"><use href="#coin"/></g>
+  <g transform="translate(200,196)"><use href="#coin"/></g><g transform="translate(200,182)"><use href="#coin"/></g>
+  <g transform="translate(200,168)"><use href="#coin"/></g><g transform="translate(200,154)"><use href="#coin"/></g>
+
+  <!-- Scattered front coins -->
+  <g transform="translate(132,324)"><use href="#coin"/></g>
+  <g transform="translate(268,324)"><use href="#coin"/></g>
+
+  <!-- Sparks -->
+  <circle cx="80" cy="135" r="3" fill="#ff3b5c"/>
+  <circle cx="320" cy="125" r="3" fill="#ffd54f"/>
+  <circle cx="200" cy="105" r="3.5" fill="#ff3b5c"/>
+  <circle cx="145" cy="135" r="2" fill="#ffd54f"/>
+  <circle cx="260" cy="120" r="2.5" fill="#ff3b5c"/>
+</svg>

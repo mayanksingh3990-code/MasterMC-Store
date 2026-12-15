@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="62%">
+      <stop offset="0%" stop-color="#590a1b"/>
+      <stop offset="55%" stop-color="#22070d"/>
+      <stop offset="100%" stop-color="#0f0f0f"/>
+    </radialGradient>
+    <linearGradient id="goldTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff4b3"/>
+      <stop offset="50%" stop-color="#ffbe0b"/>
+      <stop offset="100%" stop-color="#b87700"/>
+    </linearGradient>
+    <linearGradient id="goldSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#754700"/>
+      <stop offset="45%" stop-color="#f5aa00"/>
+      <stop offset="100%" stop-color="#5c3500"/>
+    </linearGradient>
+    <g id="coin">
+      <path d="M-34,0 v12 a34,12 0 0,0 68,0 v-12 z" fill="url(#goldSide)" stroke="#e00024" stroke-width="1.8"/>
+      <ellipse cx="0" cy="0" rx="34" ry="12" fill="url(#goldTop)" stroke="#e00024" stroke-width="2"/>
+      <ellipse cx="0" cy="0" rx="23" ry="7.5" fill="none" stroke="#8a5600" stroke-width="1.2" opacity="0.75"/>
+    </g>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="328" rx="178" ry="42" fill="#181820" stroke="#e00024" stroke-opacity="0.6" stroke-width="2.5"/>
+
+  <!-- Outer left & right stacks -->
+  <g transform="translate(82,290)"><use href="#coin"/></g><g transform="translate(82,278)"><use href="#coin"/></g>
+  <g transform="translate(82,266)"><use href="#coin"/></g><g transform="translate(82,254)"><use href="#coin"/></g>
+  <g transform="translate(82,242)"><use href="#coin"/></g><g transform="translate(82,230)"><use href="#coin"/></g>
+  <g transform="translate(82,218)"><use href="#coin"/></g><g transform="translate(82,206)"><use href="#coin"/></g>
+
+  <g transform="translate(318,290)"><use href="#coin"/></g><g transform="translate(318,278)"><use href="#coin"/></g>
+  <g transform="translate(318,266)"><use href="#coin"/></g><g transform="translate(318,254)"><use href="#coin"/></g>
+  <g transform="translate(318,242)"><use href="#coin"/></g><g transform="translate(318,230)"><use href="#coin"/></g>
+  <g transform="translate(318,218)"><use href="#coin"/></g><g transform="translate(318,206)"><use href="#coin"/></g>
+
+  <!-- Inner left & right tall stacks -->
+  <g transform="translate(138,302)"><use href="#coin"/></g><g transform="translate(138,290)"><use href="#coin"/></g>
+  <g transform="translate(138,278)"><use href="#coin"/></g><g transform="translate(138,266)"><use href="#coin"/></g>
+  <g transform="translate(138,254)"><use href="#coin"/></g><g transform="translate(138,242)"><use href="#coin"/></g>
+  <g transform="translate(138,230)"><use href="#coin"/></g><g transform="translate(138,218)"><use href="#coin"/></g>
+  <g transform="translate(138,206)"><use href="#coin"/></g><g transform="translate(138,194)"><use href="#coin"/></g>
+  <g transform="translate(138,182)"><use href="#coin"/></g><g transform="translate(138,170)"><use href="#coin"/></g>
+
+  <g transform="translate(262,302)"><use href="#coin"/></g><g transform="translate(262,290)"><use href="#coin"/></g>
+  <g transform="translate(262,278)"><use href="#coin"/></g><g transform="translate(262,266)"><use href="#coin"/></g>
+  <g transform="translate(262,254)"><use href="#coin"/></g><g transform="translate(262,242)"><use href="#coin"/></g>
+  <g transform="translate(262,230)"><use href="#coin"/></g><g transform="translate(262,218)"><use href="#coin"/></g>
+  <g transform="translate(262,206)"><use href="#coin"/></g><g transform="translate(262,194)"><use href="#coin"/></g>
+  <g transform="translate(262,182)"><use href="#coin"/></g><g transform="translate(262,170)"><use href="#coin"/></g>
+
+  <!-- Center grand stack (14 coins) -->
+  <g transform="translate(200,312)"><use href="#coin"/></g><g transform="translate(200,300)"><use href="#coin"/></g>
+  <g transform="translate(200,288)"><use href="#coin"/></g><g transform="translate(200,276)"><use href="#coin"/></g>
+  <g transform="translate(200,264)"><use href="#coin"/></g><g transform="translate(200,252)"><use href="#coin"/></g>
+  <g transform="translate(200,240)"><use href="#coin"/></g><g transform="translate(200,228)"><use href="#coin"/></g>
+  <g transform="translate(200,216)"><use href="#coin"/></g><g transform="translate(200,204)"><use href="#coin"/></g>
+  <g transform="translate(200,192)"><use href="#coin"/></g><g transform="translate(200,180)"><use href="#coin"/></g>
+  <g transform="translate(200,168)"><use href="#coin"/></g><g transform="translate(200,156)"><use href="#coin"/></g>
+
+  <!-- Front overflowing coin piles -->
+  <g transform="translate(115,326)"><use href="#coin"/></g><g transform="translate(115,314)"><use href="#coin"/></g>
+  <g transform="translate(168,332)"><use href="#coin"/></g><g transform="translate(168,320)"><use href="#coin"/></g>
+  <g transform="translate(232,332)"><use href="#coin"/></g><g transform="translate(232,320)"><use href="#coin"/></g>
+  <g transform="translate(285,326)"><use href="#coin"/></g><g transform="translate(285,314)"><use href="#coin"/></g>
+
+  <!-- Royal Ruby Crown atop center stack -->
+  <path d="M168,140 L176,104 L192,122 L200,94 L208,122 L224,104 L232,140 Z" fill="url(#goldTop)" stroke="#e00024" stroke-width="2.5"/>
+  <polygon points="200,114 207,124 200,134 193,124" fill="#ff173d" stroke="#fff" stroke-width="1"/>
+  <circle cx="176" cy="102" r="4" fill="#ff173d"/>
+  <circle cx="200" cy="92" r="5" fill="#ff173d"/>
+  <circle cx="224" cy="102" r="4" fill="#ff173d"/>
+
+  <!-- Radiant sparks -->
+  <circle cx="65" cy="135" r="3" fill="#ff3b5c"/>
+  <circle cx="335" cy="135" r="3" fill="#ffd54f"/>
+  <circle cx="120" cy="105" r="2.5" fill="#ffd54f"/>
+  <circle cx="280" cy="105" r="2.5" fill="#ff3b5c"/>
+  <circle cx="200" cy="68" r="4" fill="#ff3b5c"/>
+</svg>

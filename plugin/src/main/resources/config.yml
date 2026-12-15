@@ -1,0 +1,45 @@
+# Unique ID for this Minecraft server (e.g. "lifesteal", "pvp").
+# Each order is delivered ONCE per server-id when the player comes online.
+server-id: lifesteal
+
+# URL of your MasterMC Razorpay delivery backend (no trailing slash)
+api-url: "https://your-backend-domain.com"
+
+# Must match PLUGIN_API_SECRET in backend/.env
+api-secret: "REPLACE_WITH_PLUGIN_API_SECRET"
+
+# How often (in seconds) to check online players for new purchases (set 0 to only check on join)
+poll-interval-seconds: 15
+
+# Configure the console commands to run for each store package.
+# Placeholders: {player} = player username (includes '.' for Bedrock), {quantity} = item quantity
+# Leave a list empty [] on servers where that package should not run anything.
+packages:
+  vip-rank:
+    - "lp user {player} parent set vip"
+  legend-rank:
+    - "lp user {player} parent set legend"
+  master-rank:
+    - "lp user {player} parent set master"
+  boss-rank:
+    - "lp user {player} parent set boss"
+  king-rank:
+    - "lp user {player} parent set king"
+
+  vote-crate:
+    - "crate key give {player} vote {quantity}"
+  king-crate:
+    - "crate key give {player} king {quantity}"
+  master-crate:
+    - "crate key give {player} master {quantity}"
+  god-crate:
+    - "crate key give {player} god {quantity}"
+
+  points-100:
+    - "points give {player} 100"
+  points-500:
+    - "points give {player} 500"
+  points-1000:
+    - "points give {player} 1000"
+  points-2500:
+    - "points give {player} 2500"

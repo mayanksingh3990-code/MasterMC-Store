@@ -1,0 +1,6 @@
+name: MasterMCDelivery
+version: 1.0.0
+main: in.mastermc.delivery.MasterMCDeliveryPlugin
+api-version: '1.21'
+author: MasterMC
+description: Executes store purchase commands once per server when a player joins.
